@@ -1,0 +1,55 @@
+{
+  "users": [
+    {
+      "name": "Alice Johnso",
+      "email": "alice.johnson@example.com",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Bob Brown",
+      "email": "bob.brown@example.com"
+    },
+    {
+      "id": "3",
+      "name": "Charlie Davis",
+      "email": "charlie.davis@example.com"
+    },
+    {
+      "id": "4",
+      "name": "Diana Evans",
+      "email": "diana.evans@example.com"
+    },
+    {
+      "id": "5",
+      "name": "Ethan Foster",
+      "email": "ethan.foster@example.com"
+    },
+    {
+      "id": "6",
+      "name": "Fiona Garcia",
+      "email": "fiona.garcia@example.com"
+    },
+    {
+      "id": "7",
+      "name": "George Harris",
+      "email": "george.harris@example.com"
+    },
+    {
+      "id": "8",
+      "name": "Hannah Ingram",
+      "email": "hannah.ingram@example.com"
+    },
+    {
+      "id": "9",
+      "name": "Ian Jackson",
+      "email": "ian.jackson@example.com"
+    },
+    {
+      "id": "10",
+      "name": "Julia Kelly",
+      "email": "julia.kelly@example.com"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
